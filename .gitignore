@@ -1,0 +1,8 @@
+# Файлы, которые не нужно заливать на GitHub
+node_modules/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.zip

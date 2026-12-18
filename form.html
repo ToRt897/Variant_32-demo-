@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Форма — Учебный клуб · V32</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="form">
+  <header><p class="brand">Учебный клуб · V32</p><nav aria-label="Основная навигация"><a href="index.html">Главная</a><a href="catalog.html">Каталог</a></nav></header>
+  <main class="page">
+    <h1>Запись на встречу</h1>
+    <p>Учебная форма. Введённое запоминается в браузере до отправки.</p>
+    <form class="request-form" method="get">
+      <p class="form-field">
+        <label for="item">Название встречи</label>
+        <select id="item" name="item" required>
+          <option value="">Выберите из списка</option>
+          <option value="item1">Код по шагам</option><option value="item2">Ясный текст</option><option value="item3">Логика задач</option>
+        </select>
+      </p>
+      <p class="form-field">
+        <label for="quantity">Количество участников</label>
+        <input id="quantity" name="quantity" type="number" min="1" step="1" value="3" required>
+      </p>
+      <p class="form-field">
+        <label for="notes">Вопрос к разбору</label>
+        <textarea id="notes" name="notes" rows="4" placeholder="Опишите ваши пожелания"></textarea>
+      </p>
+      <p class="check-field">
+        <input id="extra1" name="extra1" type="checkbox" value="yes" checked>
+        <label for="extra1">Нужна памятка</label>
+      </p>
+      <p class="check-field">
+        <input id="extra2" name="extra2" type="checkbox" value="yes">
+        <label for="extra2">Разбор с примерами</label>
+      </p>
+      <p class="form-field">
+        <label for="level">Подробность разбора</label>
+        <input id="level" name="level" type="range" min="1" max="5" step="1" value="3">
+        <span class="range-labels"><span>Кратко</span><span>Подробно</span></span>
+      </p>
+      <button type="submit">Проверить и отправить</button>
+    </form>
+    <p><a href="index.html">Назад на главную</a></p>
+  </main>
+  <footer>Учебный прототип · Вариант 32</footer>
+  <script src="js/config.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/actions.js"></script>
+  <script src="js/form-page.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог — Учебный клуб · V32</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="catalog">
+  <header><p class="brand">Учебный клуб · V32</p><nav aria-label="Основная навигация"><a href="index.html">Главная</a><a href="form.html">Форма</a></nav></header>
+  <main class="page">
+    <h1>Встречи клуба</h1>
+    <p>Выберите встречу или найдите её через поиск.</p>
+    <!-- ПАНЕЛЬ ПОИСКА. Кнопки из BUTTONS (config.js) вставляются в конец этого блока. -->
+    <div id="toolbar">
+      <label for="search">Поиск по встречам</label>
+      <!-- id="search" — по нему JS находит поле: getEl("#search") -->
+      <input id="search" type="search" placeholder="Например: код" autocomplete="off">
+    </div>
+
+    <!-- Сообщения (ошибки, предупреждения). Скрыто, пока пусто. -->
+    <p id="status" role="status" hidden></p>
+
+    <!-- Подпись «Показано: N из M». Текст ставит JS. -->
+    <p id="counter"></p>
+
+    <!-- Сюда JS выводит карточки из CATALOG (config.js). Руками здесь ничего не пишем. -->
+    <div class="products" id="catalog"></div>
+
+    <!-- «Ничего не найдено». Показывается, только когда карточек 0. -->
+    <p id="empty-message" hidden></p>
+
+    <noscript><p>Для работы каталога нужен включённый JavaScript.</p></noscript>
+  </main>
+  <footer>Учебный прототип · Вариант 32</footer>
+  <!-- Порядок подключения ВАЖЕН: каждый следующий файл использует предыдущие. -->
+  <script src="js/config.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/actions.js"></script>
+  <script src="js/catalog-page.js"></script>
+</body>
+</html>
